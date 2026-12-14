@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+# Data hasil antara dan file sumber mentah
+data/interim/
+data/raw/*.pdf
+
+# Model dan bobot (disimpan di Hugging Face, bukan di GitHub)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+adapter/
+lora_adapter/
+
+# Index vektor dan keluaran training
+chroma_db/
+outputs/
+wandb/
+
+# Token dan rahasia
+.env
+*.token
