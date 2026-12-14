@@ -1,0 +1,625 @@
+no,buku,bab,bagian,paragraf
+1,KESATU,RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA,Menurut Waktu,
+2,KESATU,RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA,Menurut Waktu,
+3,KESATU,RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA,Menurut Waktu,
+4,KESATU,RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA,Menurut Tempat,Asas Wilayah atau Teritorial
+5,KESATU,RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA,Menurut Tempat,Asas Pelindungan dan Asas Nasional Pasif
+6,KESATU,RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA,Menurut Tempat,Asas Universal
+7,KESATU,RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA,Menurut Tempat,Asas Universal
+8,KESATU,RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA,Menurut Tempat,Asas Nasional Aktif
+9,KESATU,RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA,Menurut Tempat,Pengecualian
+10,KESATU,RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA,Waktu Tindak Pidana,
+11,KESATU,RUANG LINGKUP BERLAKUNYA KETENTUAN PERATURAN PERUNDANG-UNDANGAN PIDANA,Tempat Tindak Pidana,
+12,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Umum
+13,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Permufakatan Jahat
+14,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Permufakatan Jahat
+15,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Persiapan
+16,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Persiapan
+17,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Percobaan
+18,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Percobaan
+19,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Percobaan
+20,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Penyertaan
+21,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Penyertaan
+22,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Penyertaan
+23,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Pengulangan
+24,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Tindak Pidana Aduan
+25,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Tindak Pidana Aduan
+26,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Tindak Pidana Aduan
+27,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Tindak Pidana Aduan
+28,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Tindak Pidana Aduan
+29,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Tindak Pidana Aduan
+30,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Tindak Pidana Aduan
+31,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Alasan Pembenar
+32,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Alasan Pembenar
+33,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Alasan Pembenar
+34,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Alasan Pembenar
+35,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Tindak Pidana,Alasan Pembenar
+36,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Umum
+37,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Umum
+38,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Umum
+39,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Umum
+40,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Alasan Pemaaf
+41,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Alasan Pemaaf
+42,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Alasan Pemaaf
+43,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Alasan Pemaaf
+44,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Alasan Pemaaf
+45,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Pertanggungjawaban Korporasi
+46,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Pertanggungjawaban Korporasi
+47,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Pertanggungjawaban Korporasi
+48,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Pertanggungjawaban Korporasi
+49,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Pertanggungjawaban Korporasi
+50,KESATU,TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA,Pertanggungjawaban Pidana,Pertanggungjawaban Korporasi
+51,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Tujuan Pemidanaan
+52,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Tujuan Pemidanaan
+53,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Pedoman Pemidanaan
+54,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Pedoman Pemidanaan
+55,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Pedoman Pemidanaan
+56,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Pedoman Pemidanaan
+57,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Pedoman Penerapan Pidana Penjara dengan Perumusan Tunggal dan Perumusan Alternatif
+58,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Pemberatan Pidana
+59,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Pemberatan Pidana
+60,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Ketentuan Lain tentang Pemidanaan
+61,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Ketentuan Lain tentang Pemidanaan
+62,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Ketentuan Lain tentang Pemidanaan
+63,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Tujuan dan Pedoman Pemidanaan,Ketentuan Lain tentang Pemidanaan
+64,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+65,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+66,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+67,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+68,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+69,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+70,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+71,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+72,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+73,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+74,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+75,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+76,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+77,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+78,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+79,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+80,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+81,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+82,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+83,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+84,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+85,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+86,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+87,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+88,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+89,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+90,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+91,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+92,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+93,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+94,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+95,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+96,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+97,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+98,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+99,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+100,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+101,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+102,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Pidana
+103,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Tindakan
+104,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Tindakan
+105,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Tindakan
+106,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Tindakan
+107,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Tindakan
+108,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Tindakan
+109,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Tindakan
+110,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Tindakan
+111,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan,Tindakan
+112,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN","Diversi, Tindakan, dan Pidana bagi Anak",Diversi
+113,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN","Diversi, Tindakan, dan Pidana bagi Anak",Tindakan
+114,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN","Diversi, Tindakan, dan Pidana bagi Anak",Pidana
+115,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN","Diversi, Tindakan, dan Pidana bagi Anak",Pidana
+116,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN","Diversi, Tindakan, dan Pidana bagi Anak",Pidana
+117,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN","Diversi, Tindakan, dan Pidana bagi Anak",Pidana
+118,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan bagi Korporasi,Pidana
+119,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan bagi Korporasi,Pidana
+120,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan bagi Korporasi,Pidana
+121,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan bagi Korporasi,Pidana
+122,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan bagi Korporasi,Pidana
+123,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan bagi Korporasi,Tindakan
+124,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Pidana dan Tindakan bagi Korporasi,Tindakan
+125,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Perbarengan,
+126,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Perbarengan,
+127,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Perbarengan,
+128,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Perbarengan,
+129,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Perbarengan,
+130,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Perbarengan,
+131,KESATU,"PEMIDANAAN, PIDANA, DAN TINDAKAN",Perbarengan,
+132,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Penuntutan,
+133,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Penuntutan,
+134,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Penuntutan,
+135,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Penuntutan,
+136,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Penuntutan,
+137,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Penuntutan,
+138,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Penuntutan,
+139,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Penuntutan,
+140,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Pelaksanaan Pidana,
+141,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Pelaksanaan Pidana,
+142,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Pelaksanaan Pidana,
+143,KESATU,GUGURNYA KEWENANGAN PENUNTUTAN DAN PELAKSANAAN PIDANA,Gugurnya Kewenangan Pelaksanaan Pidana,
+144,KESATU,PENGERTIAN ISTILAH,,
+145,KESATU,PENGERTIAN ISTILAH,,
+146,KESATU,PENGERTIAN ISTILAH,,
+147,KESATU,PENGERTIAN ISTILAH,,
+148,KESATU,PENGERTIAN ISTILAH,,
+149,KESATU,PENGERTIAN ISTILAH,,
+150,KESATU,PENGERTIAN ISTILAH,,
+151,KESATU,PENGERTIAN ISTILAH,,
+152,KESATU,PENGERTIAN ISTILAH,,
+153,KESATU,PENGERTIAN ISTILAH,,
+154,KESATU,PENGERTIAN ISTILAH,,
+155,KESATU,PENGERTIAN ISTILAH,,
+156,KESATU,PENGERTIAN ISTILAH,,
+157,KESATU,PENGERTIAN ISTILAH,,
+158,KESATU,PENGERTIAN ISTILAH,,
+159,KESATU,PENGERTIAN ISTILAH,,
+160,KESATU,PENGERTIAN ISTILAH,,
+161,KESATU,PENGERTIAN ISTILAH,,
+162,KESATU,PENGERTIAN ISTILAH,,
+163,KESATU,PENGERTIAN ISTILAH,,
+164,KESATU,PENGERTIAN ISTILAH,,
+165,KESATU,PENGERTIAN ISTILAH,,
+166,KESATU,PENGERTIAN ISTILAH,,
+167,KESATU,PENGERTIAN ISTILAH,,
+168,KESATU,PENGERTIAN ISTILAH,,
+169,KESATU,PENGERTIAN ISTILAH,,
+170,KESATU,PENGERTIAN ISTILAH,,
+171,KESATU,PENGERTIAN ISTILAH,,
+172,KESATU,PENGERTIAN ISTILAH,,
+173,KESATU,PENGERTIAN ISTILAH,,
+174,KESATU,PENGERTIAN ISTILAH,,
+175,KESATU,PENGERTIAN ISTILAH,,
+176,KESATU,PENGERTIAN ISTILAH,,
+177,KESATU,PENGERTIAN ISTILAH,,
+178,KESATU,PENGERTIAN ISTILAH,,
+179,KESATU,PENGERTIAN ISTILAH,,
+180,KESATU,PENGERTIAN ISTILAH,,
+181,KESATU,PENGERTIAN ISTILAH,,
+182,KESATU,PENGERTIAN ISTILAH,,
+183,KESATU,PENGERTIAN ISTILAH,,
+184,KESATU,PENGERTIAN ISTILAH,,
+185,KESATU,PENGERTIAN ISTILAH,,
+186,KESATU,PENGERTIAN ISTILAH,,
+187,KESATU,ATURAN PENUTUP,,
+188,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Ideologi Negara,Penyebaran dan Pengembangan Ajaran Komunisme/Marxisme-Leninisme atau Paham Lain
+189,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Ideologi Negara,Penyebaran dan Pengembangan Ajaran Komunisme/Marxisme-Leninisme atau Paham Lain
+190,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Ideologi Negara,Peniadaan dan Penggantian Ideologi Pancasila
+191,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana Makar,Makar terhadap Presiden dan/ atau Wakil Presiden
+192,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana Makar,Makar terhadap Negara Kesatuan Republik Indonesia
+193,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana Makar,Makar terhadap Pemerintah
+194,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana Makar,Makar terhadap Pemerintah
+195,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana Makar,Makar terhadap Pemerintah
+196,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana Makar,Makar terhadap Pemerintah
+197,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pertahanan Negara
+198,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pertahanan Negara
+199,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pertahanan Negara
+200,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pertahanan Negara
+201,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pertahanan Negara
+202,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pertahanan Negara
+203,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pengkhianatan terhadap Negara dan Pembocoran Rahasia Negara
+204,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pengkhianatan terhadap Negara dan Pembocoran Rahasia Negara
+205,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pengkhianatan terhadap Negara dan Pembocoran Rahasia Negara
+206,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pengkhianatan terhadap Negara dan Pembocoran Rahasia Negara
+207,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pengkhianatan terhadap Negara dan Pembocoran Rahasia Negara
+208,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pengkhianatan terhadap Negara dan Pembocoran Rahasia Negara
+209,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Pengkhianatan terhadap Negara dan Pembocoran Rahasia Negara
+210,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Sabotase dan Tindak Pidana pada Waktu Perang
+211,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Sabotase dan Tindak Pidana pada Waktu Perang
+212,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Sabotase dan Tindak Pidana pada Waktu Perang
+213,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Sabotase dan Tindak Pidana pada Waktu Perang
+214,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Sabotase dan Tindak Pidana pada Waktu Perang
+215,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Sabotase dan Tindak Pidana pada Waktu Perang
+216,KEDUA,TINDAK PIDANA TERHADAP KEAMANAN NEGARA,Tindak Pidana terhadap Pertahanan Negara,Sabotase dan Tindak Pidana pada Waktu Perang
+217,KEDUA,TINDAK PIDANA TERHADAP MARTABAT PRESIDEN DAN/ATAU WAKIL PRESIDEN,Penyerangan terhadap Presiden dan/atau Wakil Presiden,
+218,KEDUA,TINDAK PIDANA TERHADAP MARTABAT PRESIDEN DAN/ATAU WAKIL PRESIDEN,Penyerangan Kehormatan atau Harkat dan Martabat Presiden,
+219,KEDUA,TINDAK PIDANA TERHADAP MARTABAT PRESIDEN DAN/ATAU WAKIL PRESIDEN,Penyerangan Kehormatan atau Harkat dan Martabat Presiden,
+220,KEDUA,TINDAK PIDANA TERHADAP MARTABAT PRESIDEN DAN/ATAU WAKIL PRESIDEN,Penyerangan Kehormatan atau Harkat dan Martabat Presiden,
+221,KEDUA,TINDAK PIDANA TERHADAP NEGARA SAHABAT,Makar terhadap Negara Sahabat,Makar untuk Melepaskan Wilayah Negara Sahabat
+222,KEDUA,TINDAK PIDANA TERHADAP NEGARA SAHABAT,Makar terhadap Negara Sahabat,Makar untuk Melepaskan Wilayah Negara Sahabat
+223,KEDUA,TINDAK PIDANA TERHADAP NEGARA SAHABAT,Makar terhadap Negara Sahabat,Makar untuk Melepaskan Wilayah Negara Sahabat
+224,KEDUA,TINDAK PIDANA TERHADAP NEGARA SAHABAT,Makar terhadap Negara Sahabat,Makar terhadap Kepala Negara Sahabat
+225,KEDUA,TINDAK PIDANA TERHADAP NEGARA SAHABAT,Penyerangan terhadap Kepala Negara Sahabat dan Wakil Kepala Negara Sahabat serta Penodaan Bendera,Penyerangan terhadap Kepala Negara Sahabat dan Wakil Kepala Negara Sahabat
+226,KEDUA,TINDAK PIDANA TERHADAP NEGARA SAHABAT,Penyerangan terhadap Kepala Negara Sahabat dan Wakil Kepala Negara Sahabat serta Penodaan Bendera,Penyerangan Kehormatan atau Harkat dan Martabat Kepala Negara Sahabat dan Wakil Negara Sahabat
+227,KEDUA,TINDAK PIDANA TERHADAP NEGARA SAHABAT,Penyerangan terhadap Kepala Negara Sahabat dan Wakil Kepala Negara Sahabat serta Penodaan Bendera,Penyerangan Kehormatan atau Harkat dan Martabat Kepala Negara Sahabat dan Wakil Negara Sahabat
+228,KEDUA,TINDAK PIDANA TERHADAP NEGARA SAHABAT,Penyerangan terhadap Kepala Negara Sahabat dan Wakil Kepala Negara Sahabat serta Penodaan Bendera,Penyerangan Kehormatan atau Harkat dan Martabat Kepala Negara Sahabat dan Wakil Negara Sahabat
+229,KEDUA,TINDAK PIDANA TERHADAP NEGARA SAHABAT,Penyerangan terhadap Kepala Negara Sahabat dan Wakil Kepala Negara Sahabat serta Penodaan Bendera,Penyerangan Kehormatan atau Harkat dan Martabat Kepala Negara Sahabat dan Wakil Negara Sahabat
+230,KEDUA,TINDAK PIDANA TERHADAP NEGARA SAHABAT,Penyerangan terhadap Kepala Negara Sahabat dan Wakil Kepala Negara Sahabat serta Penodaan Bendera,Penyerangan Kehormatan atau Harkat dan Martabat Kepala Negara Sahabat dan Wakil Negara Sahabat
+231,KEDUA,TINDAK PIDANA TERHADAP NEGARA SAHABAT,Penyerangan terhadap Kepala Negara Sahabat dan Wakil Kepala Negara Sahabat serta Penodaan Bendera,Penodaan Bendera Kebangsaan Negara Sahabat
+232,KEDUA,TINDAK PIDANA TERHADAP PENYELENGGARAAN RAPAT LEMBAGA LEGISLATIF DAN BADAN PEMERINTAH,,
+233,KEDUA,TINDAK PIDANA TERHADAP PENYELENGGARAAN RAPAT LEMBAGA LEGISLATIF DAN BADAN PEMERINTAH,,
+234,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk","Penodaan terhadap Bendera Negara, Lambang Negara, dan Lagu Kebangsaan"
+235,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk","Penodaan terhadap Bendera Negara, Lambang Negara, dan Lagu Kebangsaan"
+236,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk","Penodaan terhadap Bendera Negara, Lambang Negara, dan Lagu Kebangsaan"
+237,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk","Penodaan terhadap Bendera Negara, Lambang Negara, dan Lagu Kebangsaan"
+238,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk","Penodaan terhadap Bendera Negara, Lambang Negara, dan Lagu Kebangsaan"
+239,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk","Penodaan terhadap Bendera Negara, Lambang Negara, dan Lagu Kebangsaan"
+240,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk",Penghinaan terhadap Pemerintah atau Lembaga Negara
+241,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk",Penghinaan terhadap Pemerintah atau Lembaga Negara
+242,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk",Penghinaan terhadap Golongan Penduduk
+243,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk",Penghinaan terhadap Golongan Penduduk
+244,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk",Tindak Pidana atas Dasar Diskriminasi Ras dan Etnis
+245,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Penghinaan terhadap Simbol Negara, Pemerintah atau Lembaga Negara, dan Golongan Penduduk",Tindak Pidana atas Dasar Diskriminasi Ras dan Etnis
+246,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Penghasutan dan Penawaran untuk Melakukan Tindak Pidana,Penghasutan untuk Melawan Penguasa Umum
+247,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Penghasutan dan Penawaran untuk Melakukan Tindak Pidana,Penghasutan untuk Melawan Penguasa Umum
+248,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Penghasutan dan Penawaran untuk Melakukan Tindak Pidana,Penghasutan untuk Melawan Penguasa Umum
+249,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Penghasutan dan Penawaran untuk Melakukan Tindak Pidana,Penawaran untuk Melakukan Tindak Pidana
+250,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Penghasutan dan Penawaran untuk Melakukan Tindak Pidana,Penawaran untuk Melakukan Tindak Pidana
+251,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Penghasutan dan Penawaran untuk Melakukan Tindak Pidana,Penawaran untuk Melakukan Tindak Pidana
+252,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Penghasutan dan Penawaran untuk Melakukan Tindak Pidana,Penawaran untuk Melakukan Tindak Pidana
+253,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Tidak Melaporkan atau Memberitahukan Adanya Orang yang Hendak Melakukan Tindak Pidana,Tidak Melaporkan Adanya Permufakatan Jahat
+254,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Tidak Melaporkan atau Memberitahukan Adanya Orang yang Hendak Melakukan Tindak Pidana,Tidak Memberitahukan Kepada Pejabat yang Berwenang Adanya Orang yang Berencana Melakukan Tindak Pidana
+255,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Tidak Melaporkan atau Memberitahukan Adanya Orang yang Hendak Melakukan Tindak Pidana,Tidak Memberitahukan Kepada Pejabat yang Berwenang Adanya Orang yang Berencana Melakukan Tindak Pidana
+256,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,"Penyelenggaraan Pawai, Unjuk Rasa, atau Demonstrasi"
+257,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Memasuki Rumah dan Pekarangan Orang Lain
+258,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Penyadapan
+259,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Penyadapan
+260,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Memaksa Masuk Kantor Pemerintah
+261,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Turut Serta dalam Organisasi yang Bertujuan Melakukan Tindak Pidana
+262,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Melakukan Kekerasan terhadap Orang atau Barang
+263,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Penyiaran atau Penyebarluasan Berita atau Pemberitahuan Bohong
+264,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Penyiaran atau Penyebarluasan Berita atau Pemberitahuan Bohong
+265,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Gangguan terhadap Ketenteraman Lingkungan dan Rapat Umum
+266,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Gangguan terhadap Ketenteraman Lingkungan dan Rapat Umum
+267,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Gangguan terhadap Ketenteraman Lingkungan dan Rapat Umum
+268,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Gangguan terhadap Pemakaman dan Jenazah
+269,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Gangguan terhadap Pemakaman dan Jenazah
+270,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Gangguan terhadap Pemakaman dan Jenazah
+271,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Gangguan terhadap Ketertiban dan Ketenteraman Umum,Gangguan terhadap Pemakaman dan Jenazah
+272,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Penggunaan Ijazah atau Gelar Akademik Palsu,
+273,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Tindak Pidana Perizinan,Gadai Tanpa Izin
+274,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Tindak Pidana Perizinan,Penyelenggaraan Pesta atau Keramaian
+275,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Tindak Pidana Perizinan,Menjalankan Pekerjaan tanpa Izin atau Melampaui Kewenangan
+276,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,Tindak Pidana Perizinan,Pemberian atau Penerimaan Barang kepada dan dari Narapidana
+277,KEDUA,TINDAK PIDANA TERHADAP KETERTIBAN UMUM,"Gangguan terhadap Tanah, Benih, Tanaman, dan Pekarangan",
+278,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Penyesatan Proses Peradilan,
+279,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+280,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+281,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+282,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+283,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+284,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+285,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+286,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+287,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+288,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+289,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+290,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+291,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+292,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Mengganggu dan Merintangi Proses Peradilan,
+293,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,"Perusakan Gedung, Ruang Sidang, dan Alat Perlengkapan Sidang Pengadilan",
+294,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Pelindungan Saksi dan Korban,
+295,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Pelindungan Saksi dan Korban,
+296,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Pelindungan Saksi dan Korban,
+297,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Pelindungan Saksi dan Korban,
+298,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Pelindungan Saksi dan Korban,
+299,KEDUA,TINDAK PIDANA TERHADAP PROSES PERADILAN,Pelindungan Saksi dan Korban,
+300,KEDUA,"TINDAK PIDANA TERHADAP AGAMA, KEPERCAYAAN, DAN KEHIDUPAN BERAGAMA ATAU KEPERCAYAAN",Tindak Pidana terhadap Agama dan Kepercayaan,
+301,KEDUA,"TINDAK PIDANA TERHADAP AGAMA, KEPERCAYAAN, DAN KEHIDUPAN BERAGAMA ATAU KEPERCAYAAN",Tindak Pidana terhadap Agama dan Kepercayaan,
+302,KEDUA,"TINDAK PIDANA TERHADAP AGAMA, KEPERCAYAAN, DAN KEHIDUPAN BERAGAMA ATAU KEPERCAYAAN",Tindak Pidana terhadap Agama dan Kepercayaan,
+303,KEDUA,"TINDAK PIDANA TERHADAP AGAMA, KEPERCAYAAN, DAN KEHIDUPAN BERAGAMA ATAU KEPERCAYAAN",Tindak Pidana terhadap Kehidupan Beragama atau Kepercayaan,
+304,KEDUA,"TINDAK PIDANA TERHADAP AGAMA, KEPERCAYAAN, DAN KEHIDUPAN BERAGAMA ATAU KEPERCAYAAN",Tindak Pidana terhadap Kehidupan Beragama atau Kepercayaan,
+305,KEDUA,"TINDAK PIDANA TERHADAP AGAMA, KEPERCAYAAN, DAN KEHIDUPAN BERAGAMA ATAU KEPERCAYAAN",Tindak Pidana terhadap Kehidupan Beragama atau Kepercayaan,
+306,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,"Tindak Pidana Tentang Senjata Api, Amunisi Bahan Peledak, dan Senjata Lain"
+307,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,"Tindak Pidana Tentang Senjata Api, Amunisi Bahan Peledak, dan Senjata Lain"
+308,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,"Mengakibatkan Kebakaran, Ledakan, dan Banjir"
+309,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,"Mengakibatkan Kebakaran, Ledakan, dan Banjir"
+310,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,"Mengakibatkan Kebakaran, Ledakan, dan Banjir"
+311,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,"Mengakibatkan Kebakaran, Ledakan, dan Banjir"
+312,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,Merintangi Pekerjaan Pemadaman Kebakaran
+313,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,Merintangi Pekerjaan Pemadaman Kebakaran
+314,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,Mengakibatkan Bahaya Umum
+315,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,Mengakibatkan Bahaya Umum
+316,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,Mengakibatkan Bahaya Umum
+317,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,Mengakibatkan Bahaya Umum
+318,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana yang Membahayakan Keamanan Umum,Tanpa Izin Membuat Bahan Peledak
+319,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Bangunan,Bangunan Listrik
+320,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Bangunan,Bangunan Listrik
+321,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Bangunan,Bangunan Lalu Lintas Umum
+322,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Bangunan,Bangunan Lalu Lintas Umum
+323,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Bangunan,Bangunan Lalu Lintas Umum
+324,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Bangunan,Bangunan Lalu Lintas Umum
+325,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Bangunan,Rambu Pelayaran
+326,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Bangunan,Rambu Pelayaran
+327,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Bangunan,Perusakan Gedung
+328,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Bangunan,Perusakan Gedung
+329,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Kapal,
+330,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Perusakan Kapal,
+331,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Kenakalan terhadap Orang atau Barang,
+332,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana terhadap Informatika dan Elektronika,Penggunaan dan Perusakan Informasi Elektronik
+333,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana terhadap Informatika dan Elektronika,Tanpa Hak Menggunakan atau Mengakses Komputer dan Sistem Elektronik
+334,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana terhadap Informatika dan Elektronika,Tanpa Hak Menggunakan atau Mengakses Komputer dan Sistem Elektronik
+335,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana terhadap Informatika dan Elektronika,Tanpa Hak Menggunakan atau Mengakses Komputer dan Sistem Elektronik
+336,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG","Tindak Pidana Pengusikan, Kecerobohan Pemeliharaan, dan Penganiayaan Hewan",
+337,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG","Tindak Pidana Pengusikan, Kecerobohan Pemeliharaan, dan Penganiayaan Hewan",
+338,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG","Tindak Pidana Pengusikan, Kecerobohan Pemeliharaan, dan Penganiayaan Hewan",
+339,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Kecerobohan yang Membahayakan Umum,
+340,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Kecerobohan yang Membahayakan Umum,
+341,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Tindak Pidana Kecerobohan yang Membahayakan Umum,
+342,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Perbuatan yang Membahayakan Nyawa atau Kesehatan,
+343,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Perbuatan yang Membahayakan Nyawa atau Kesehatan,
+344,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG",Perbuatan yang Membahayakan Nyawa atau Kesehatan,
+345,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG","Tindak Pidana Jual Beli Organ, Jaringan Tubuh, dan Darah Manusia",
+346,KEDUA,"TINDAK PIDANA YANG MEMBAHAYAKAN KEAMANAN UMUM BAGI ORANG, KESEHATAN, DAN BARANG","Tindak Pidana Jual Beli Organ, Jaringan Tubuh, dan Darah Manusia",
+347,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pemaksaan terhadap Pejabat
+348,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pemaksaan terhadap Pejabat
+349,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pemaksaan terhadap Pejabat
+350,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pemaksaan terhadap Pejabat
+351,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pengabaian terhadap Perintah Pejabat yang Berwenang
+352,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pengabaian terhadap Perintah Pejabat yang Berwenang
+353,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pengabaian terhadap Perintah Pejabat yang Berwenang
+354,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pengabaian terhadap Perintah Pejabat yang Berwenang
+355,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pengabaian terhadap Perintah Pejabat yang Berwenang
+356,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pengabaian terhadap Perintah Pejabat yang Berwenang
+357,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pengabaian terhadap Perintah Pejabat yang Berwenang
+358,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pengabaian terhadap Perintah Pejabat yang Berwenang
+359,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Pengabaian terhadap Wajib Bela Negara
+360,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Perusakan Maklumat Negara
+361,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Laporan atau Pengaduan Palsu
+362,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,"Penggunaan Kepangkatan, Gelar, dan Tanda Kebesaran"
+363,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,"Penggunaan Kepangkatan, Gelar, dan Tanda Kebesaran"
+364,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Perusakan Bukti Surat untuk Kepentingan Jabatan Umum
+365,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Perusakan Bukti Surat untuk Kepentingan Jabatan Umum
+366,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Perusakan Bukti Surat untuk Kepentingan Jabatan Umum
+367,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana terhadap Pejabat,Perusakan Bukti Surat untuk Kepentingan Jabatan Umum
+368,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,"Penganjuran Desersi, Pemberontakan, dan Pembangkangan Tentara Nasional Indonesia",
+369,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,"Penganjuran Desersi, Pemberontakan, dan Pembangkangan Tentara Nasional Indonesia",
+370,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Penyalahgunaan Surat Pengangkutan Ternak,
+371,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Tindak Pidana Irigasi,
+372,KEDUA,TINDAK PIDANA TERHADAP KEKUASAAN PEMERINTAHAN,Penggandaan Surat Resmi Negara Tanpa Izin,
+373,KEDUA,TINDAK PIDANA KETERANGAN PALSU DI ATAS SUMPAH,,
+374,KEDUA,TINDAK PIDANA PEMALSUAN MATA UANG DAN UANG KERTAS,,
+375,KEDUA,TINDAK PIDANA PEMALSUAN MATA UANG DAN UANG KERTAS,,
+376,KEDUA,TINDAK PIDANA PEMALSUAN MATA UANG DAN UANG KERTAS,,
+377,KEDUA,TINDAK PIDANA PEMALSUAN MATA UANG DAN UANG KERTAS,,
+378,KEDUA,TINDAK PIDANA PEMALSUAN MATA UANG DAN UANG KERTAS,,
+379,KEDUA,TINDAK PIDANA PEMALSUAN MATA UANG DAN UANG KERTAS,,
+380,KEDUA,TINDAK PIDANA PEMALSUAN MATA UANG DAN UANG KERTAS,,
+381,KEDUA,TINDAK PIDANA PEMALSUAN MATA UANG DAN UANG KERTAS,,
+382,KEDUA,"TINDAK PIDANA PEMALSUAN METERAI, CAP NEGARA, DAN TERA NEGARA",Pemalsuan Meterai,
+383,KEDUA,"TINDAK PIDANA PEMALSUAN METERAI, CAP NEGARA, DAN TERA NEGARA",Pemalsuan Meterai,
+384,KEDUA,"TINDAK PIDANA PEMALSUAN METERAI, CAP NEGARA, DAN TERA NEGARA",Pemalsuan dan Penggunaan Cap Negara dan Tera Negara,
+385,KEDUA,"TINDAK PIDANA PEMALSUAN METERAI, CAP NEGARA, DAN TERA NEGARA",Pemalsuan dan Penggunaan Cap Negara dan Tera Negara,
+386,KEDUA,"TINDAK PIDANA PEMALSUAN METERAI, CAP NEGARA, DAN TERA NEGARA",Pemalsuan dan Penggunaan Cap Negara dan Tera Negara,
+387,KEDUA,"TINDAK PIDANA PEMALSUAN METERAI, CAP NEGARA, DAN TERA NEGARA",Pemalsuan dan Penggunaan Cap Negara dan Tera Negara,
+388,KEDUA,"TINDAK PIDANA PEMALSUAN METERAI, CAP NEGARA, DAN TERA NEGARA",Pemalsuan dan Penggunaan Cap Negara dan Tera Negara,
+389,KEDUA,"TINDAK PIDANA PEMALSUAN METERAI, CAP NEGARA, DAN TERA NEGARA","Pengedaran Meterai, Cap, atau Tanda yang Dipalsu",
+390,KEDUA,"TINDAK PIDANA PEMALSUAN METERAI, CAP NEGARA, DAN TERA NEGARA","Pengedaran Meterai, Cap, atau Tanda yang Dipalsu",
+391,KEDUA,TINDAK PIDANA PEMALSUAN SURAT,Pemalsuan Surat,
+392,KEDUA,TINDAK PIDANA PEMALSUAN SURAT,Pemalsuan Surat,
+393,KEDUA,TINDAK PIDANA PEMALSUAN SURAT,Pemalsuan Surat,
+394,KEDUA,TINDAK PIDANA PEMALSUAN SURAT,Keterangan Palsu dalam Akta Autentik,
+395,KEDUA,TINDAK PIDANA PEMALSUAN SURAT,Pemalsuan terhadap Surat Keterangan,
+396,KEDUA,TINDAK PIDANA PEMALSUAN SURAT,Pemalsuan terhadap Surat Keterangan,
+397,KEDUA,TINDAK PIDANA PEMALSUAN SURAT,Pemalsuan terhadap Surat Keterangan,
+398,KEDUA,TINDAK PIDANA PEMALSUAN SURAT,Pemalsuan terhadap Surat Keterangan,
+399,KEDUA,TINDAK PIDANA PEMALSUAN SURAT,Pemalsuan terhadap Surat Keterangan,
+400,KEDUA,TINDAK PIDANA PEMALSUAN SURAT,Pemalsuan terhadap Surat Keterangan,
+401,KEDUA,TINDAK PIDANA TERHADAP ASAL USUL DAN PERKAWINAN,,
+402,KEDUA,TINDAK PIDANA TERHADAP ASAL USUL DAN PERKAWINAN,,
+403,KEDUA,TINDAK PIDANA TERHADAP ASAL USUL DAN PERKAWINAN,,
+404,KEDUA,TINDAK PIDANA TERHADAP ASAL USUL DAN PERKAWINAN,,
+405,KEDUA,TINDAK PIDANA TERHADAP ASAL USUL DAN PERKAWINAN,,
+406,KEDUA,TINDAK PIDANA KESUSILAAN,Kesusilaan Di Muka Umum,
+407,KEDUA,TINDAK PIDANA KESUSILAAN,Pornografi,
+408,KEDUA,TINDAK PIDANA KESUSILAAN,Mempertunjukkan Alat Pencegah Kehamilan,
+409,KEDUA,TINDAK PIDANA KESUSILAAN,Mempertunjukkan Alat Pencegah Kehamilan,
+410,KEDUA,TINDAK PIDANA KESUSILAAN,Mempertunjukkan Alat Pencegah Kehamilan,
+411,KEDUA,TINDAK PIDANA KESUSILAAN,Perzinaan,
+412,KEDUA,TINDAK PIDANA KESUSILAAN,Perzinaan,
+413,KEDUA,TINDAK PIDANA KESUSILAAN,Perzinaan,
+414,KEDUA,TINDAK PIDANA KESUSILAAN,Perbuatan Cabul,Percabulan
+415,KEDUA,TINDAK PIDANA KESUSILAAN,Perbuatan Cabul,Percabulan
+416,KEDUA,TINDAK PIDANA KESUSILAAN,Perbuatan Cabul,Percabulan
+417,KEDUA,TINDAK PIDANA KESUSILAAN,Perbuatan Cabul,Percabulan
+418,KEDUA,TINDAK PIDANA KESUSILAAN,Perbuatan Cabul,Percabulan
+419,KEDUA,TINDAK PIDANA KESUSILAAN,Perbuatan Cabul,Memudahkan Percabulan dan Persetubuhan
+420,KEDUA,TINDAK PIDANA KESUSILAAN,Perbuatan Cabul,Memudahkan Percabulan dan Persetubuhan
+421,KEDUA,TINDAK PIDANA KESUSILAAN,Perbuatan Cabul,Memudahkan Percabulan dan Persetubuhan
+422,KEDUA,TINDAK PIDANA KESUSILAAN,Perbuatan Cabul,Memudahkan Percabulan dan Persetubuhan
+423,KEDUA,TINDAK PIDANA KESUSILAAN,Perbuatan Cabul,Memudahkan Percabulan dan Persetubuhan
+424,KEDUA,TINDAK PIDANA KESUSILAAN,Minuman dan Bahan yang Memabukkan,
+425,KEDUA,TINDAK PIDANA KESUSILAAN,Pemanfaatan Anak untuk Pengemisan,
+426,KEDUA,TINDAK PIDANA KESUSILAAN,Perjudian,
+427,KEDUA,TINDAK PIDANA KESUSILAAN,Perjudian,
+428,KEDUA,TINDAK PIDANA PENELANTARAN ORANG,,
+429,KEDUA,TINDAK PIDANA PENELANTARAN ORANG,,
+430,KEDUA,TINDAK PIDANA PENELANTARAN ORANG,,
+431,KEDUA,TINDAK PIDANA PENELANTARAN ORANG,,
+432,KEDUA,TINDAK PIDANA PENELANTARAN ORANG,,
+433,KEDUA,TINDAK PIDANA PENGHINAAN,Pencemaran,
+434,KEDUA,TINDAK PIDANA PENGHINAAN,Fitnah,
+435,KEDUA,TINDAK PIDANA PENGHINAAN,Fitnah,
+436,KEDUA,TINDAK PIDANA PENGHINAAN,Penghinaan Ringan,
+437,KEDUA,TINDAK PIDANA PENGHINAAN,Pengaduan Fitnah,
+438,KEDUA,TINDAK PIDANA PENGHINAAN,Persangkaan Palsu,
+439,KEDUA,TINDAK PIDANA PENGHINAAN,Pencemaran Orang Mati,
+440,KEDUA,TINDAK PIDANA PENGHINAAN,"Pengaduan, Pemberatan Pidana, dan Pidana Tambahan",
+441,KEDUA,TINDAK PIDANA PENGHINAAN,"Pengaduan, Pemberatan Pidana, dan Pidana Tambahan",
+442,KEDUA,TINDAK PIDANA PENGHINAAN,"Pengaduan, Pemberatan Pidana, dan Pidana Tambahan",
+443,KEDUA,TINDAK PIDANA PEMBUKAAN RAHASIA,,
+444,KEDUA,TINDAK PIDANA PEMBUKAAN RAHASIA,,
+445,KEDUA,TINDAK PIDANA PEMBUKAAN RAHASIA,,
+446,KEDUA,TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG,Perampasan Kemerdekaan Orang dan Pemaksaan,
+447,KEDUA,TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG,Perampasan Kemerdekaan Orang dan Pemaksaan,
+448,KEDUA,TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG,Perampasan Kemerdekaan Orang dan Pemaksaan,
+449,KEDUA,TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG,Perampasan Kemerdekaan Orang dan Pemaksaan,
+450,KEDUA,TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG,Perampasan Kemerdekaan Orang,Penculikan
+451,KEDUA,TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG,Perampasan Kemerdekaan Orang,Penyanderaan
+452,KEDUA,TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG,Perampasan Kemerdekaan terhadap Anak dan Perempuan,Pengalihan Kekuasaan
+453,KEDUA,TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG,Perampasan Kemerdekaan terhadap Anak dan Perempuan,Menyembunyikan Anak
+454,KEDUA,TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG,Perampasan Kemerdekaan terhadap Anak dan Perempuan,Melarikan Anak dan Perempuan
+455,KEDUA,TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG,Perdagangan Orang,
+456,KEDUA,TINDAK PIDANA TERHADAP KEMERDEKAAN ORANG,Pidana Tambahan,
+457,KEDUA,TINDAK PIDANA PENYELUNDUPAN MANUSIA,,
+458,KEDUA,TINDAK PIDANA TERHADAP NYAWA DAN JANIN,Pembunuhan,
+459,KEDUA,TINDAK PIDANA TERHADAP NYAWA DAN JANIN,Pembunuhan,
+460,KEDUA,TINDAK PIDANA TERHADAP NYAWA DAN JANIN,Pembunuhan,
+461,KEDUA,TINDAK PIDANA TERHADAP NYAWA DAN JANIN,Pembunuhan,
+462,KEDUA,TINDAK PIDANA TERHADAP NYAWA DAN JANIN,Pembunuhan,
+463,KEDUA,TINDAK PIDANA TERHADAP NYAWA DAN JANIN,Aborsi,
+464,KEDUA,TINDAK PIDANA TERHADAP NYAWA DAN JANIN,Aborsi,
+465,KEDUA,TINDAK PIDANA TERHADAP NYAWA DAN JANIN,Aborsi,
+466,KEDUA,TINDAK PIDANA TERHADAP TUBUH,Penganiayaan,
+467,KEDUA,TINDAK PIDANA TERHADAP TUBUH,Penganiayaan,
+468,KEDUA,TINDAK PIDANA TERHADAP TUBUH,Penganiayaan,
+469,KEDUA,TINDAK PIDANA TERHADAP TUBUH,Penganiayaan,
+470,KEDUA,TINDAK PIDANA TERHADAP TUBUH,Penganiayaan,
+471,KEDUA,TINDAK PIDANA TERHADAP TUBUH,Penganiayaan,
+472,KEDUA,TINDAK PIDANA TERHADAP TUBUH,Penyerangan dan Perkelahian secara Berkelompok,
+473,KEDUA,TINDAK PIDANA TERHADAP TUBUH,Perkosaan,
+474,KEDUA,TINDAK PIDANA YANG MENGAKIBATKAN MATI ATAU LUKA KARENA KEALPAAN,,
+475,KEDUA,TINDAK PIDANA YANG MENGAKIBATKAN MATI ATAU LUKA KARENA KEALPAAN,,
+476,KEDUA,TINDAK PIDANA PENCURIAN,,
+477,KEDUA,TINDAK PIDANA PENCURIAN,,
+478,KEDUA,TINDAK PIDANA PENCURIAN,,
+479,KEDUA,TINDAK PIDANA PENCURIAN,,
+480,KEDUA,TINDAK PIDANA PENCURIAN,,
+481,KEDUA,TINDAK PIDANA PENCURIAN,,
+482,KEDUA,TINDAK PIDANA PEMERASAN DAN PENGANCAMAN,,
+483,KEDUA,TINDAK PIDANA PEMERASAN DAN PENGANCAMAN,,
+484,KEDUA,TINDAK PIDANA PEMERASAN DAN PENGANCAMAN,,
+485,KEDUA,TINDAK PIDANA PEMERASAN DAN PENGANCAMAN,,
+486,KEDUA,TINDAK PIDANA PENGGELAPAN,,
+487,KEDUA,TINDAK PIDANA PENGGELAPAN,,
+488,KEDUA,TINDAK PIDANA PENGGELAPAN,,
+489,KEDUA,TINDAK PIDANA PENGGELAPAN,,
+490,KEDUA,TINDAK PIDANA PENGGELAPAN,,
+491,KEDUA,TINDAK PIDANA PENGGELAPAN,,
+492,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+493,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+494,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+495,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+496,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+497,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+498,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+499,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+500,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+501,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+502,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+503,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+504,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+505,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+506,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+507,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+508,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+509,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+510,KEDUA,TINDAK PIDANA PERBUATAN CURANG,,
+511,KEDUA,TINDAK PIDANA TERHADAP KEPERCAYAAN DALAM MENJALANKAN USAHA,Perbuatan Merugikan dan Penipuan terhadap Kreditur,
+512,KEDUA,TINDAK PIDANA TERHADAP KEPERCAYAAN DALAM MENJALANKAN USAHA,Perbuatan Merugikan dan Penipuan terhadap Kreditur,
+513,KEDUA,TINDAK PIDANA TERHADAP KEPERCAYAAN DALAM MENJALANKAN USAHA,Perbuatan Merugikan dan Penipuan terhadap Kreditur,
+514,KEDUA,TINDAK PIDANA TERHADAP KEPERCAYAAN DALAM MENJALANKAN USAHA,Perbuatan Merugikan dan Penipuan terhadap Kreditur,
+515,KEDUA,TINDAK PIDANA TERHADAP KEPERCAYAAN DALAM MENJALANKAN USAHA,Perbuatan Merugikan dan Penipuan terhadap Kreditur,
+516,KEDUA,TINDAK PIDANA TERHADAP KEPERCAYAAN DALAM MENJALANKAN USAHA,Perbuatan Curang Pengurus atau Komisaris,
+517,KEDUA,TINDAK PIDANA TERHADAP KEPERCAYAAN DALAM MENJALANKAN USAHA,Perbuatan Curang Pengurus atau Komisaris,
+518,KEDUA,TINDAK PIDANA TERHADAP KEPERCAYAAN DALAM MENJALANKAN USAHA,Perbuatan Curang Pengurus atau Komisaris,
+519,KEDUA,TINDAK PIDANA TERHADAP KEPERCAYAAN DALAM MENJALANKAN USAHA,Perdamaian untuk Memperoleh Keuntungan,
+520,KEDUA,TINDAK PIDANA TERHADAP KEPERCAYAAN DALAM MENJALANKAN USAHA,Penarikan Barang Tanpa Hak,
+521,KEDUA,TINDAK PIDANA PERUSAKAN DAN PENGHANCURAN BARANG DAN BANGUNAN GEDUNG,Perusakan dan Penghancuran Barang,
+522,KEDUA,TINDAK PIDANA PERUSAKAN DAN PENGHANCURAN BARANG DAN BANGUNAN GEDUNG,Perusakan dan Penghancuran Bangunan Gedung,
+523,KEDUA,TINDAK PIDANA PERUSAKAN DAN PENGHANCURAN BARANG DAN BANGUNAN GEDUNG,Perusakan dan Penghancuran Bangunan Gedung,
+524,KEDUA,TINDAK PIDANA PERUSAKAN DAN PENGHANCURAN BARANG DAN BANGUNAN GEDUNG,Perusakan dan Penghancuran Bangunan Gedung,
+525,KEDUA,TINDAK PIDANA PERUSAKAN DAN PENGHANCURAN BARANG DAN BANGUNAN GEDUNG,Perusakan dan Penghancuran Bangunan Gedung,
+526,KEDUA,TINDAK PIDANA PERUSAKAN DAN PENGHANCURAN BARANG DAN BANGUNAN GEDUNG,Perusakan dan Penghancuran Bangunan Gedung,
+527,KEDUA,TINDAK PIDANA JABATAN,Penolakan atau Pengabaian Tugas yang Diminta,
+528,KEDUA,TINDAK PIDANA JABATAN,Penolakan atau Pengabaian Tugas yang Diminta,
+529,KEDUA,TINDAK PIDANA JABATAN,Tindak Pidana Paksaan dan Tindak Pidana Penyiksaan,
+530,KEDUA,TINDAK PIDANA JABATAN,Tindak Pidana Paksaan dan Tindak Pidana Penyiksaan,
+531,KEDUA,TINDAK PIDANA JABATAN,Penyalahgunaan Jabatan atau Kewenangan,
+532,KEDUA,TINDAK PIDANA JABATAN,Penyalahgunaan Jabatan atau Kewenangan,
+533,KEDUA,TINDAK PIDANA JABATAN,Penyalahgunaan Jabatan atau Kewenangan,
+534,KEDUA,TINDAK PIDANA JABATAN,Penyalahgunaan Jabatan atau Kewenangan,
+535,KEDUA,TINDAK PIDANA JABATAN,Penyalahgunaan Jabatan atau Kewenangan,
+536,KEDUA,TINDAK PIDANA JABATAN,Penyalahgunaan Jabatan atau Kewenangan,
+537,KEDUA,TINDAK PIDANA JABATAN,Penyalahgunaan Jabatan atau Kewenangan,
+538,KEDUA,TINDAK PIDANA JABATAN,Penyalahgunaan Jabatan atau Kewenangan,
+539,KEDUA,TINDAK PIDANA JABATAN,Penyalahgunaan Jabatan atau Kewenangan,
+540,KEDUA,TINDAK PIDANA JABATAN,Penyalahgunaan Jabatan atau Kewenangan,
+541,KEDUA,TINDAK PIDANA JABATAN,Penyalahgunaan Jabatan atau Kewenangan,
+542,KEDUA,TINDAK PIDANA PELAYARAN,Pembajakan dan Kekerasan terhadap dan di atas Kapal,
+543,KEDUA,TINDAK PIDANA PELAYARAN,Pembajakan dan Kekerasan terhadap dan di atas Kapal,
+544,KEDUA,TINDAK PIDANA PELAYARAN,Pembajakan dan Kekerasan terhadap dan di atas Kapal,
+545,KEDUA,TINDAK PIDANA PELAYARAN,Pembajakan dan Kekerasan terhadap dan di atas Kapal,
+546,KEDUA,TINDAK PIDANA PELAYARAN,Pembajakan dan Kekerasan terhadap dan di atas Kapal,
+547,KEDUA,TINDAK PIDANA PELAYARAN,Pembajakan dan Kekerasan terhadap dan di atas Kapal,
+548,KEDUA,TINDAK PIDANA PELAYARAN,Pembajakan dan Kekerasan terhadap dan di atas Kapal,
+549,KEDUA,TINDAK PIDANA PELAYARAN,Pemalsuan Surat Keterangan Kapal dan Laporan Palsu,
+550,KEDUA,TINDAK PIDANA PELAYARAN,Pemalsuan Surat Keterangan Kapal dan Laporan Palsu,
+551,KEDUA,TINDAK PIDANA PELAYARAN,Pemalsuan Surat Keterangan Kapal dan Laporan Palsu,
+552,KEDUA,TINDAK PIDANA PELAYARAN,Pemalsuan Surat Keterangan Kapal dan Laporan Palsu,
+553,KEDUA,TINDAK PIDANA PELAYARAN,"Penyerangan, Pemberontakan, dan Pembangkangan di Kapal",
+554,KEDUA,TINDAK PIDANA PELAYARAN,"Penyerangan, Pemberontakan, dan Pembangkangan di Kapal",
+555,KEDUA,TINDAK PIDANA PELAYARAN,"Penyerangan, Pemberontakan, dan Pembangkangan di Kapal",
+556,KEDUA,TINDAK PIDANA PELAYARAN,"Penyerangan, Pemberontakan, dan Pembangkangan di Kapal",
+557,KEDUA,TINDAK PIDANA PELAYARAN,"Penyerangan, Pemberontakan, dan Pembangkangan di Kapal",
+558,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+559,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+560,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+561,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+562,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+563,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+564,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+565,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+566,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+567,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+568,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+569,KEDUA,TINDAK PIDANA PELAYARAN,Penyalahgunaan Wewenang dan Pelanggaran Kewajiban,
+570,KEDUA,TINDAK PIDANA PELAYARAN,Perusakan Barang Muatan dan Keperluan Kapal,
+571,KEDUA,TINDAK PIDANA PELAYARAN,Menjalankan Profesi sebagai Awak Kapal,
+572,KEDUA,TINDAK PIDANA PELAYARAN,Menjalankan Profesi sebagai Awak Kapal,
+573,KEDUA,TINDAK PIDANA PELAYARAN,Penandatanganan Konosemen dan Tiket Perjalanan,
+574,KEDUA,TINDAK PIDANA PELAYARAN,Penandatanganan Konosemen dan Tiket Perjalanan,
+575,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perusakan Sarana Penerbangan dan Pesawat Udara,
+576,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perusakan Sarana Penerbangan dan Pesawat Udara,
+577,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perusakan Sarana Penerbangan dan Pesawat Udara,
+578,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perusakan Sarana Penerbangan dan Pesawat Udara,
+579,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Pembajakan Pesawat Udara,
+580,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Pembajakan Pesawat Udara,
+581,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perbuatan yang Membahayakan Keselamatan Penerbangan,
+582,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perbuatan yang Membahayakan Keselamatan Penerbangan,
+583,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perbuatan yang Membahayakan Keselamatan Penerbangan,
+584,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perbuatan yang Membahayakan Keselamatan Penerbangan,
+585,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perbuatan yang Membahayakan Keselamatan Penerbangan,
+586,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perbuatan yang Membahayakan Keselamatan Penerbangan,
+587,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perbuatan yang Membahayakan Keselamatan Penerbangan,
+588,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perbuatan yang Membahayakan Keselamatan Penerbangan,
+589,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Perbuatan yang Membahayakan Keselamatan Penerbangan,
+590,KEDUA,TINDAK PIDANA PENERBANGAN DAN TINDAK PIDANA TERHADAP SARANA SERTA PRASARANA PENERBANGAN,Tindak Pidana Asuransi Pesawat Udara,
+591,KEDUA,"TINDAK PIDANA PENADAHAN, PENERBITAN, DAN PENCETAKAN",Tindak Pidana Penadahan,
+592,KEDUA,"TINDAK PIDANA PENADAHAN, PENERBITAN, DAN PENCETAKAN",Tindak Pidana Penadahan,
+593,KEDUA,"TINDAK PIDANA PENADAHAN, PENERBITAN, DAN PENCETAKAN",Tindak Pidana Penadahan,
+594,KEDUA,"TINDAK PIDANA PENADAHAN, PENERBITAN, DAN PENCETAKAN",Tindak Pidana Penerbitan dan Pencetakan,
+595,KEDUA,"TINDAK PIDANA PENADAHAN, PENERBITAN, DAN PENCETAKAN",Tindak Pidana Penerbitan dan Pencetakan,
+596,KEDUA,"TINDAK PIDANA PENADAHAN, PENERBITAN, DAN PENCETAKAN",Tindak Pidana Penerbitan dan Pencetakan,
+597,KEDUA,TINDAK PIDANA BERDASARKAN HUKUM YANG HIDUP DALAM MASYARAKAT,,
+598,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Berat Terhadap Hak Asasi Manusia,
+599,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Berat Terhadap Hak Asasi Manusia,
+600,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Terorisme,
+601,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Terorisme,
+602,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Terorisme,
+603,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Korupsi,
+604,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Korupsi,
+605,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Korupsi,
+606,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Korupsi,
+607,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Pencucian Uang,
+608,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Pencucian Uang,
+609,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Narkotika,
+610,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Narkotika,
+611,KEDUA,TINDAK PIDANA KHUSUS,Tindak Pidana Narkotika,
+612,KEDUA,TINDAK PIDANA KHUSUS,"Permufakatan Jahat, Persiapan, Percobaan, dan Pembantuan Tindak Pidana Khusus",
+613,KEDUA,KETENTUAN PERALIHAN,,
+614,KEDUA,KETENTUAN PERALIHAN,,
+615,KEDUA,KETENTUAN PERALIHAN,,
+616,KEDUA,KETENTUAN PERALIHAN,,
+617,KEDUA,KETENTUAN PERALIHAN,,
+618,KEDUA,KETENTUAN PERALIHAN,,
+619,KEDUA,KETENTUAN PERALIHAN,,
+620,KEDUA,KETENTUAN PERALIHAN,,
+621,KEDUA,KETENTUAN PENUTUP,,
+622,KEDUA,KETENTUAN PENUTUP,,
+623,KEDUA,KETENTUAN PENUTUP,,
+624,KEDUA,KETENTUAN PENUTUP,,
