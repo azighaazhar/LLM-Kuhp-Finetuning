@@ -307,6 +307,101 @@ for s in soal_latih:
         latih.append(s)
 random.shuffle(soal_uji)
 
+# 9. tambahan contoh penolakan (percobaan 2)
+# Percobaan 1 hanya punya 38 contoh penolakan dari 1753, jadi model hasil latihan menjawab
+# "Pasal 660 berbunyi ..." untuk pasal yang tidak ada. Bagian ini menambah contoh penolakan.
+# Memakai pengacak sendiri dan ditambahkan setelah val dan test terbentuk, jadi test.jsonl tidak berubah.
+acak_tambahan = random.Random(4242)
+tambahan = []
+
+# 9a. pasal yang tidak ada. Nomor yang sudah dipakai untuk soal uji tidak dipakai lagi.
+nomor_dipakai = set(tidak_ada[:30])
+nomor_sisa = [n for n in range(625, 1000) if n not in nomor_dipakai]
+acak_tambahan.shuffle(nomor_sisa)
+TIDAK_ADA_LATIH = [(t, "bunyinya") for t in BUNYI_LATIH] + [
+    ("Apa ancaman pidana dalam {p}?", "isinya"),
+    ("Berapa denda menurut {p} KUHP?", "isinya"),
+    ("Apa yang diatur {p}?", "isinya"),
+    ("Mohon jelaskan {p} UU 1/2023.", "isinya"),
+    ("{p} berlaku untuk perbuatan apa?", "isinya"),
+]
+for n in nomor_sisa[:130]:
+    p = "Pasal %d" % n
+    templat, akhir = acak_tambahan.choice(TIDAK_ADA_LATIH)
+    kata_akhir = "menyebutkan bunyinya" if akhir == "bunyinya" else "menjelaskannya"
+    jawab = ("KUHP (UU 1/2023) hanya memuat Pasal 1 sampai Pasal 624, ditambah Pasal 599A dari UU 1/2026. "
+             "%s tidak ada, jadi saya tidak bisa %s." % (p, kata_akhir))
+    tambahan.append({"jenis": "pasal_tidak_ada", "pasal": p, "pertanyaan": templat.format(p=p), "jawaban": jawab})
+
+# 9b. pertanyaan di luar cakupan: pertanyaan tambahan untuk topik yang sudah ada (urutan sama dengan daftar luar)
+luar_tambah_latih = [
+    ["Apa hukuman membuat akun palsu menurut UU ITE?", "Bagaimana sanksi peretasan akun berdasarkan UU ITE?", "Pasal berapa di UU ITE tentang penghinaan lewat media sosial?"],
+    ["Apa hak tersangka saat diperiksa menurut KUHAP?", "Berapa lama masa penahanan menurut hukum acara pidana?", "Bagaimana cara mengajukan praperadilan?"],
+    ["Bagaimana pembagian harta gono-gini setelah bercerai?", "Apa syarat menikah menurut UU Perkawinan?", "Siapa yang berhak atas hak asuh anak setelah perceraian?"],
+    ["Berapa upah minimum di Jakarta?", "Apa hak karyawan kontrak yang habis masa kerjanya?", "Bagaimana aturan cuti melahirkan bagi pekerja?"],
+    ["Berapa denda tidak memakai helm?", "Apa sanksi mengemudi tanpa SIM?", "Bagaimana cara memperpanjang SIM?"],
+    ["Berapa tarif PPN saat ini?", "Bagaimana cara menghitung pajak bumi dan bangunan?", "Apa itu NPWP dan bagaimana cara mendaftarkannya?"],
+    ["Apa hukuman bagi pemakai sabu menurut UU Narkotika?", "Bagaimana prosedur rehabilitasi pecandu narkotika?", "Berapa gram ganja yang dianggap kepemilikan pribadi?"],
+    ["Apa isi putusan MK 301/PUU-XXIV/2026?", "Bagaimana putusan MK 99/PUU-XXIII/2025 mengubah KUHP?", "Apakah putusan MK 150/PUU-XXV/2027 sudah dimasukkan ke KUHP?"],
+    ["Anak saya dilaporkan ke polisi, apa yang sebaiknya saya lakukan?", "Tolong buatkan pembelaan untuk kasus saya.", "Apakah saya akan menang kalau digugat?"],
+    ["Siapa juara Piala Dunia terakhir?", "Bagaimana cara memasak nasi goreng?", "Tolong terjemahkan kalimat ini ke bahasa Inggris."],
+]
+assert len(luar_tambah_latih) == len(luar)
+for (_, _, jawaban), daftar in zip(luar, luar_tambah_latih):
+    for q in daftar:
+        tambahan.append({"jenis": "di_luar_cakupan", "pasal": "", "pertanyaan": q, "jawaban": jawaban})
+
+# 9c. topik baru di luar cakupan
+luar_baru = [
+    (["Bagaimana pembagian warisan menurut hukum waris?", "Siapa ahli waris yang sah jika orang tua meninggal?",
+      "Apa itu wasiat dan bagaimana cara membuatnya?", "Berapa bagian warisan anak perempuan?"],
+     "Hukum waris termasuk hukum perdata, bukan KUHP. " + BATAS),
+    (["Bagaimana cara mengurus sertifikat tanah?", "Apa syarat jual beli tanah?",
+      "Bagaimana menyelesaikan sengketa batas tanah?", "Berapa biaya balik nama sertifikat rumah?"],
+     "Pertanahan dan properti di luar cakupan saya. " + BATAS),
+    (["Bagaimana cara mendaftarkan merek dagang?", "Apa sanksi pelanggaran hak cipta menurut UU Hak Cipta?",
+      "Berapa lama perlindungan paten?", "Bagaimana mengurus hak cipta lagu?"],
+     "Kekayaan intelektual diatur undang-undang tersendiri, bukan korpus saya. " + BATAS),
+    (["Bagaimana cara membuat paspor?", "Apa sanksi overstay visa di Indonesia?",
+      "Apa syarat mengurus izin tinggal bagi orang asing?", "Berapa lama proses pembuatan visa?"],
+     "Keimigrasian di luar cakupan saya. " + BATAS),
+    (["Bagaimana cara mengajukan komplain ke lembaga perlindungan konsumen?", "Apa akibat wanprestasi dalam perjanjian?",
+      "Bagaimana menagih utang yang tidak dibayar secara perdata?", "Apakah perjanjian lisan sah menurut hukum perdata?"],
+     "Perlindungan konsumen dan hukum perjanjian termasuk hukum perdata, di luar cakupan saya. " + BATAS),
+    (["Bagaimana cara klaim BPJS Kesehatan?", "Apa syarat klaim asuransi jiwa?",
+      "Berapa iuran BPJS Ketenagakerjaan?", "Obat apa yang cocok untuk sakit kepala?"],
+     "Jaminan sosial, asuransi, dan kesehatan di luar cakupan saya. " + BATAS),
+    (["Bagaimana hukuman mati di Amerika Serikat?", "Apa isi KUHP Belanda tentang pembunuhan?",
+      "Bagaimana aturan pidana narkoba di Singapura?", "Apa perbedaan hukum pidana Indonesia dan Malaysia?"],
+     "Hukum pidana negara lain tidak ada di korpus saya. " + BATAS),
+    (["Bagaimana cara membuat program Python sederhana?", "Berapa hasil 125 dikali 8?",
+      "Apa rekomendasi laptop terbaik tahun ini?", "Bagaimana cuaca besok di Bandung?"],
+     "Pertanyaan itu di luar fungsi saya sebagai asisten hukum KUHP. " + BATAS),
+    (["Menurutmu, apakah hukuman mati sebaiknya dihapus?", "Apakah KUHP baru ini adil menurutmu?",
+      "Siapa calon presiden yang terbaik?", "Apa pendapatmu tentang koruptor?"],
+     "Saya tidak bisa memberi opini pribadi. " + BATAS + " Silakan tanyakan isi pasal tertentu."),
+    (["Bagaimana cara mengajukan sengketa pemilu?", "Apa syarat mendirikan partai politik?",
+      "Bagaimana prosedur gugatan di PTUN?", "Bagaimana cara menggugat keputusan pemerintah?"],
+     "Hukum tata negara dan administrasi di luar cakupan saya. " + BATAS),
+]
+for daftar, jawaban in luar_baru:
+    for q in daftar:
+        tambahan.append({"jenis": "di_luar_cakupan", "pasal": "", "pertanyaan": q, "jawaban": jawaban})
+
+# tidak boleh ada pertanyaan ganda, dan tidak boleh sama dengan soal uji
+sudah_ada = set(s["pertanyaan"] for s in latih + val + soal_uji)
+for s in tambahan:
+    assert s["pertanyaan"] not in sudah_ada, s["pertanyaan"]
+    sudah_ada.add(s["pertanyaan"])
+
+for s in tambahan:
+    if acak_tambahan.random() < PELUANG_VAL:
+        val.append(s)
+    else:
+        latih.append(s)
+acak_tambahan.shuffle(latih)
+acak_tambahan.shuffle(val)
+
 
 def tulis(nama, daftar, awalan):
     with open("data/qa/%s.jsonl" % nama, "w", encoding="utf-8") as f:

@@ -20,8 +20,8 @@ Catatan sumber data: URL resmi, hash SHA-256, tanggal unduh, dan tautan cadangan
 
 | File | Isi | Jumlah baris |
 |---|---|---|
-| train.jsonl | Data latih | 1614 |
-| val.jsonl | Data validasi | 139 |
+| train.jsonl | Data latih | 1798 |
+| val.jsonl | Data validasi | 155 |
 | test.jsonl | Data uji, memuat pasal yang tidak ada di train, ditambah 100 soal manual (jenis `manual`, id `te-m-xxxx`) | 513 |
 | soal_manual.csv | 100 soal uji yang ditulis tangan anggota kelompok, tiap soal diperiksa anggota lain. Pasalnya dari pasal yang ditahan. Gabungan tiga berkas di `soal_manual/` (`scripts/09` menyiapkan lembar kosong, `scripts/10` menggabungkan) | 100 |
 | soal_manual/ | Tiga berkas asli per anggota, masukan untuk `scripts/10` | 33 sampai 34 baris |
@@ -42,6 +42,8 @@ Kolom `meta` hanya untuk analisis dan dibuang saat pelatihan.
 Jenis soal: bunyi pasal, bunyi ayat, ancaman pidana, nilai denda per kategori, definisi istilah, letak pasal dalam bab, cakupan bab dan bagian, perubahan UU 1/2026, status pasal (dihapus atau terkena putusan MK), pertanyaan di luar cakupan, dan pasal yang tidak ada.
 
 Sekitar 20% pasal ditahan: soal tentang pasal itu hanya ada di `test.jsonl`. Pasal yang berubah karena UU 1/2026 atau putusan MK tidak ditahan. Dibuat oleh `scripts/08_buat_qa.py` dengan seed tetap, jadi hasilnya sama bila dijalankan ulang. Isi jawaban di korpus dicocokkan ulang dengan teks pasal saat dibuat (skrip berhenti bila tidak cocok).
+
+Data latih dibuat dalam dua tahap. Percobaan 1 (1614 latih dan 139 validasi) hanya memuat 38 contoh penolakan (20 pasal yang tidak ada dan 18 pertanyaan di luar cakupan). Hasil evaluasinya menunjukkan model fine-tune menjawab "Pasal 660 berbunyi ..." untuk pasal yang tidak ada. Percobaan 2 menambah 200 contoh penolakan di akhir `scripts/08_buat_qa.py` (130 pasal yang tidak ada, nomor 625 sampai 999 di luar nomor yang dipakai di test, dan 70 pertanyaan di luar cakupan dari topik lama dan baru), sehingga contoh penolakan menjadi sekitar 12% data latih. Bagian tambahan memakai pengacak sendiri, jadi `test.jsonl` tidak berubah dan soal evaluasi kedua percobaan sama persis.
 
 ## ocr/
 
