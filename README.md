@@ -51,7 +51,70 @@ Penjelasan tiap file data ada di [data/README.md](data/README.md).
 
 ## Cara menjalankan
 
-Menyusul.
+Bagian ini untuk menjalankan aplikasi demo di komputer sendiri. Pelatihan model ada di `notebook.ipynb` (dijalankan di Google Colab dengan GPU T4). Aplikasi diuji di macOS dengan Python 3.14.
+
+### 1. Pasang Ollama
+
+Unduh dari https://ollama.com/download lalu buka aplikasinya sekali. Cek dengan:
+
+```bash
+ollama --version
+```
+
+### 2. Siapkan dua model
+
+Aplikasi membandingkan dua model dengan ukuran dan kuantisasi yang sama.
+
+Model dasar diunduh langsung dari Ollama (sekitar 2,5 GB):
+
+```bash
+ollama pull qwen3:4b-instruct-2507-q4_K_M
+```
+
+Model hasil fine-tune dibuat dari file GGUF. File ini tidak ada di repo karena ukurannya 2,5 GB (tautan unduhan menyusul). File GGUF juga dibuat oleh bagian 10 di `notebook.ipynb`. Letakkan `Qwen3-4B-Instruct-2507.Q4_K_M.gguf` sejajar dengan `app/Modelfile`, lalu jalankan dari folder `app`:
+
+```bash
+cd app
+ollama create kuhp-ft -f Modelfile
+cd ..
+```
+
+Cek bahwa kedua model sudah terdaftar:
+
+```bash
+ollama list
+```
+
+### 3. Pasang paket Python
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r app/requirements.txt
+```
+
+### 4. Jalankan aplikasi
+
+```bash
+python app/app.py
+```
+
+Buka http://127.0.0.1:7860, isi nama, lalu ajukan pertanyaan. Kotak centang RAG mengatur apakah teks pasal diambil dan disisipkan ke pertanyaan.
+
+Catatan:
+
+- Saat pertama dijalankan, model embedding `intfloat/multilingual-e5-small` (sekitar 470 MB) diunduh dan indeks pasal dibuat di `app/chroma_db`. Proses ini hanya terjadi sekali.
+- Jawaban pertama lebih lama karena Ollama memuat model ke memori.
+- Setiap pertanyaan dijawab sendiri. Riwayat chat hanya tampilan dan tidak dikirim ke model.
+
+### Jika ada masalah
+
+| Gejala | Penyebab dan perbaikan |
+|---|---|
+| Error koneksi ke `localhost:11434` | Ollama belum berjalan. Buka aplikasi Ollama. |
+| Error `model not found` | Model belum dibuat atau diunduh. Jalankan `ollama list` dan ulangi langkah 2. |
+| `ollama create` tidak menemukan file | File `.gguf` harus berada di folder yang sama dengan `Modelfile`. |
+| Port 7860 terpakai | Hentikan aplikasi yang lain, atau ubah `server_port` di `demo.launch` pada `app/app.py`. |
 
 ## Hasil
 

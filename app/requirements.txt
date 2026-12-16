@@ -1,0 +1,8 @@
+gradio==6.17.3
+chromadb==1.5.9
+sentence-transformers==5.1.2
+transformers==4.57.6
+torch==2.15.0
+pandas==3.1.2
+numpy==2.5.5
+markdown-it-py==4.3.0
