@@ -47,7 +47,7 @@ Penjelasan tiap file data ada di [data/README.md](data/README.md).
 - [x] Ekspor GGUF dan Ollama
 - [x] Antarmuka Gradio dan RAG
 - [x] Evaluasi
-- [ ] Laporan tutorial
+- [ ] Laporan tugas besar
 
 ## Cara menjalankan
 
@@ -71,7 +71,7 @@ Model dasar diunduh langsung dari Ollama (sekitar 2,5 GB):
 ollama pull qwen3:4b-instruct-2507-q4_K_M
 ```
 
-Model hasil fine-tune dibuat dari file GGUF. File ini tidak ada di repo karena ukurannya 2,5 GB (tautan unduhan menyusul). File GGUF juga dibuat oleh bagian 10 di `notebook.ipynb`. Letakkan `Qwen3-4B-Instruct-2507.Q4_K_M.gguf` sejajar dengan `app/Modelfile`, lalu jalankan dari folder `app`:
+Model hasil fine-tune dibuat dari file GGUF. File ini tidak ada di repo karena ukurannya 2,5 GB. Unduh dari folder Google Drive berikut, yang berisi file `.gguf` dan `Modelfile`: https://drive.google.com/drive/folders/1NqtLP8ZV4MBSPOdKwhHlWAfktUzBZUY4. File GGUF juga dibuat oleh bagian 10 di `notebook.ipynb`. Letakkan `Qwen3-4B-Instruct-2507.Q4_K_M.gguf` sejajar dengan `app/Modelfile`, lalu jalankan dari folder `app`:
 
 ```bash
 cd app
