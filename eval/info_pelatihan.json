@@ -1,0 +1,14 @@
+{
+  "gpu": "Tesla T4",
+  "memori_gpu_gb": 14.563,
+  "memori_puncak_gb": 10.035,
+  "menit_latih": 28.15,
+  "lora_r": 32,
+  "lora_alpha": 32,
+  "epoch": 3,
+  "learning_rate": 0.0002,
+  "batch_efektif": 8,
+  "contoh_latih": 1798,
+  "contoh_validasi": 155,
+  "loss_latih_akhir": 0.4224058981552698
+}

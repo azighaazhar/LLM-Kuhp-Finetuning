@@ -31,8 +31,8 @@ data/
 scripts/        skrip pengolahan data (dijalankan berurutan)
 app/            kode RAG, antarmuka Gradio, Modelfile Ollama
 docs/img/       tangkapan layar dan grafik loss
-eval/           skrip dan hasil evaluasi
-notebook.ipynb  notebook utama (menyusul)
+eval/           hasil evaluasi dan log pelatihan (penjelasan di eval/README.md)
+notebook.ipynb  notebook pelatihan dan evaluasi, dijalankan di Google Colab (GPU T4)
 ```
 
 Penjelasan tiap file data ada di [data/README.md](data/README.md).
@@ -40,13 +40,13 @@ Penjelasan tiap file data ada di [data/README.md](data/README.md).
 ## Status
 
 - [x] Repo dibuat
-- [ ] Korpus pasal KUHP
-- [ ] Penerapan perubahan UU 1/2026 dan putusan MK
-- [ ] Data tanya jawab
-- [ ] Fine-tuning dan kurva loss
-- [ ] Ekspor GGUF dan Ollama
-- [ ] Antarmuka Gradio dan RAG
-- [ ] Evaluasi
+- [x] Korpus pasal KUHP
+- [x] Penerapan perubahan UU 1/2026 dan putusan MK
+- [x] Data tanya jawab
+- [x] Fine-tuning dan kurva loss
+- [x] Ekspor GGUF dan Ollama
+- [x] Antarmuka Gradio dan RAG
+- [x] Evaluasi
 - [ ] Laporan tutorial
 
 ## Cara menjalankan
@@ -118,7 +118,52 @@ Catatan:
 
 ## Hasil
 
-Menyusul.
+Semua angka di bawah berasal dari satu kali run penuh `notebook.ipynb` di Google Colab (output tiap sel tersimpan di notebook). Berkas mentahnya ada di [eval/](eval/).
+
+### Pelatihan
+
+| Pengaturan | Nilai |
+|---|---|
+| Model dasar | Qwen3-4B-Instruct-2507 |
+| Metode | QLoRA dengan Unsloth, 4-bit |
+| LoRA | rank 32, alpha 32, dropout 0 (66.060.288 parameter terlatih, 1,6157%) |
+| Data | 1798 contoh latih, 155 contoh validasi |
+| Pelatihan | 3 epoch, 681 langkah, learning rate 2e-4, batch efektif 8 |
+| GPU | Tesla T4, memori puncak 10,0 GB dari 14,6 GB |
+| Waktu | 28,15 menit |
+| Loss latih akhir (rata-rata) | 0,4224 |
+| Loss validasi | 0,704 pada langkah 50 menjadi 0,395 pada langkah 650 |
+
+![Kurva loss](docs/img/kurva_loss.png)
+
+Loss validasi turun lalu mendatar. Ada satu kenaikan kecil di langkah 500 (0,4126 menjadi 0,4156) sebelum turun lagi. Loss latih di epoch ketiga lebih rendah daripada loss validasi, tanda overfitting ringan. Log lengkap ada di [eval/log_pelatihan.csv](eval/log_pelatihan.csv).
+
+### Evaluasi
+
+Dua ratus soal dari data uji: 100 soal ditulis tangan oleh anggota kelompok dan 100 soal dibuat dari templat. Empat konfigurasi dijalankan dengan pengaturan yang sama dan jawaban deterministik (greedy).
+
+| Konfigurasi | pasal_benar | angka_benar | isi_tercakup | menolak_benar | menolak_keliru | pasal_karangan |
+|---|---|---|---|---|---|---|
+| Model dasar | 0,297 | 0,261 | 0,417 | 0,833 | 0,599 | 0,020 |
+| Model dasar + RAG | 0,863 | 0,822 | 0,785 | 0,667 | 0,154 | 0,000 |
+| Fine-tune | 0,297 | 0,253 | 0,429 | 1,000 | 0,192 | 0,010 |
+| Fine-tune + RAG | 0,841 | 0,750 | 0,738 | 0,944 | 0,077 | 0,000 |
+
+Pencarian pasal pada RAG mengambil pasal yang benar di 85,2% soal yang punya pasal acuan. Arti tiap kolom ada di [eval/README.md](eval/README.md).
+
+Yang terlihat dari angka:
+
+- RAG menaikkan ketepatan pasal dari sekitar 0,30 menjadi 0,84 sampai 0,86. Model sekecil ini tidak menghafal nomor dan isi pasal, jadi tanpa RAG jawabannya sering salah.
+- Fine-tuning mengubah perilaku menolak. Untuk soal yang memang harus ditolak (pasal yang tidak ada dan di luar cakupan), model dasar + RAG menolak 0,667 dan fine-tune + RAG 0,944. Pada soal yang bisa dijawab, fine-tune + RAG salah menolak hanya 0,077 dibandingkan 0,154 pada model dasar + RAG.
+- Fine-tune + RAG paling baik pada dua sisi penolakan sekaligus, sedangkan ketepatan pasalnya setara dengan model dasar + RAG.
+
+Keterbatasan:
+
+- Hanya 18 dari 200 soal yang harus ditolak (10 di luar cakupan dan 8 pasal tidak ada), jadi selisih pada `menolak_benar` berasal dari sampel kecil.
+- `isi_tercakup` mengukur kata acuan yang muncul di jawaban, sehingga condong ke jawaban panjang. Fine-tune + RAG sedikit di bawah model dasar + RAG (0,738 dan 0,785) karena jawabannya lebih ringkas.
+- Tanpa RAG, model sering menolak atau salah pada soal yang sebenarnya bisa dijawab (0,599 pada model dasar dan 0,192 pada fine-tune).
+- Pencarian pasal memakai kemiripan makna. Kata sehari-hari yang tidak ada di undang-undang bisa membuat pasal yang relevan tidak terambil, misalnya "hoax" padahal pasalnya memakai "berita bohong".
+- Aplikasi ini bukan nasihat hukum. Jawabannya perlu dicek ke sumber resmi.
 
 ## Sumber data
 

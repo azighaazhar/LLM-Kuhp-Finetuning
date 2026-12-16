@@ -43,7 +43,7 @@ Jenis soal: bunyi pasal, bunyi ayat, ancaman pidana, nilai denda per kategori, d
 
 Sekitar 20% pasal ditahan: soal tentang pasal itu hanya ada di `test.jsonl`. Pasal yang berubah karena UU 1/2026 atau putusan MK tidak ditahan. Dibuat oleh `scripts/08_buat_qa.py` dengan seed tetap, jadi hasilnya sama bila dijalankan ulang. Isi jawaban di korpus dicocokkan ulang dengan teks pasal saat dibuat (skrip berhenti bila tidak cocok).
 
-Data latih dibuat dalam dua tahap. Percobaan 1 (1614 latih dan 139 validasi) hanya memuat 38 contoh penolakan (20 pasal yang tidak ada dan 18 pertanyaan di luar cakupan). Hasil evaluasinya menunjukkan model fine-tune menjawab "Pasal 660 berbunyi ..." untuk pasal yang tidak ada. Percobaan 2 menambah 200 contoh penolakan di akhir `scripts/08_buat_qa.py` (130 pasal yang tidak ada, nomor 625 sampai 999 di luar nomor yang dipakai di test, dan 70 pertanyaan di luar cakupan dari topik lama dan baru), sehingga contoh penolakan menjadi sekitar 12% data latih. Bagian tambahan memakai pengacak sendiri, jadi `test.jsonl` tidak berubah dan soal evaluasi kedua percobaan sama persis.
+Contoh penolakan membentuk sekitar 12% data latih (222 dari 1798): 139 pertanyaan tentang pasal yang tidak ada dan 83 pertanyaan di luar cakupan. Jawabannya menyebut batas isi KUHP atau cakupan korpus dan tidak menebak isi pasal. Pasal yang tidak ada memakai nomor 625 sampai 999, di luar nomor yang dipakai di test. Contoh penolakan tambahan dibuat di akhir `scripts/08_buat_qa.py` dengan pengacak sendiri, jadi `test.jsonl` tidak terpengaruh.
 
 ## ocr/
 

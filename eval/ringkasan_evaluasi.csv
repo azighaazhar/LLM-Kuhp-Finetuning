@@ -1,0 +1,5 @@
+konfigurasi,pasal_benar,angka_benar,isi_tercakup,menolak_benar,menolak_keliru,pasal_karangan,rag_kena
+dasar,0.297,0.261,0.417,0.833,0.599,0.02,
+dasar_rag,0.863,0.822,0.785,0.667,0.154,0.0,0.852
+finetune,0.297,0.253,0.429,1.0,0.192,0.01,
+finetune_rag,0.841,0.75,0.738,0.944,0.077,0.0,0.852

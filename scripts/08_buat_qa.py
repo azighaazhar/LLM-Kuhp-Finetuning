@@ -307,9 +307,9 @@ for s in soal_latih:
         latih.append(s)
 random.shuffle(soal_uji)
 
-# 9. tambahan contoh penolakan (percobaan 2)
-# Percobaan 1 hanya punya 38 contoh penolakan dari 1753, jadi model hasil latihan menjawab
-# "Pasal 660 berbunyi ..." untuk pasal yang tidak ada. Bagian ini menambah contoh penolakan.
+# 9. tambahan contoh penolakan
+# Bagian ini menambah contoh penolakan supaya model belajar menolak pasal yang tidak ada
+# dan pertanyaan di luar cakupan, tanpa menebak isinya.
 # Memakai pengacak sendiri dan ditambahkan setelah val dan test terbentuk, jadi test.jsonl tidak berubah.
 acak_tambahan = random.Random(4242)
 tambahan = []

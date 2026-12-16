@@ -1,0 +1,14 @@
+jenis,dasar,dasar_rag,finetune,finetune_rag
+ancaman,0.35,0.629,0.832,0.75
+bunyi_ayat,0.295,0.972,0.384,0.962
+bunyi_pasal,0.271,0.939,0.354,0.916
+cakupan_bab,0.74,0.805,0.88,0.881
+cakupan_bagian,0.497,0.749,0.773,0.891
+definisi,0.322,0.887,0.429,0.927
+denda_kategori,0.353,0.618,0.971,0.941
+di_luar_cakupan,,,,
+letak_pasal,0.327,0.755,0.757,0.964
+manual,0.45,0.802,0.294,0.623
+pasal_tidak_ada,,,,
+perubahan_uu2026,0.238,0.401,0.298,0.766
+status_pasal,0.256,0.91,0.286,0.723
