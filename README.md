@@ -47,7 +47,7 @@ Penjelasan tiap file data ada di [data/README.md](data/README.md).
 - [x] Ekspor GGUF dan Ollama
 - [x] Antarmuka Gradio dan RAG
 - [x] Evaluasi
-- [ ] Laporan tugas besar
+- [x] Laporan tugas besar
 
 ## Cara menjalankan
 
@@ -99,7 +99,7 @@ pip install -r app/requirements.txt
 python app/app.py
 ```
 
-Buka http://127.0.0.1:7860, isi nama, lalu ajukan pertanyaan. Kotak centang RAG mengatur apakah teks pasal diambil dan disisipkan ke pertanyaan.
+Buka alamat lokal yang muncul di terminal, isi nama, lalu ajukan pertanyaan. Kotak centang RAG mengatur apakah teks pasal diambil dan disisipkan ke pertanyaan.
 
 Catatan:
 
@@ -111,10 +111,9 @@ Catatan:
 
 | Gejala | Penyebab dan perbaikan |
 |---|---|
-| Error koneksi ke `localhost:11434` | Ollama belum berjalan. Buka aplikasi Ollama. |
+| Error koneksi ke Ollama | Ollama belum berjalan. Buka aplikasi Ollama. |
 | Error `model not found` | Model belum dibuat atau diunduh. Jalankan `ollama list` dan ulangi langkah 2. |
 | `ollama create` tidak menemukan file | File `.gguf` harus berada di folder yang sama dengan `Modelfile`. |
-| Port 7860 terpakai | Hentikan aplikasi yang lain, atau ubah `server_port` di `demo.launch` pada `app/app.py`. |
 
 ## Hasil
 
